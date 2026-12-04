@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campus Gallery | Sign Up</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="logo">CAMPUS GALLERY</div>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="signup.html">Sign Up</a>
+    </nav>
+</header>
+
+<section class="signup-section">
+    <div class="signup-container">
+        <h1>Create an Account</h1>
+        <p>Join us and explore our campus gallery.</p>
+
+        <form action="index.html" method="get">
+
+            <label>First Name</label>
+            <input type="text" name="firstname"
+                   placeholder="Enter first name" required>
+
+            <label>Last Name</label>
+            <input type="text" name="lastname"
+                   placeholder="Enter last name" required>
+
+            <label>Email Address</label>
+            <input type="email" name="email"
+                   placeholder="Enter email address" required>
+
+            <label>Username</label>
+            <input type="text" name="username"
+                   placeholder="Create a username" required>
+
+            <label>Password</label>
+            <input type="password" name="password"
+                   placeholder="Create a password" required>
+
+            <label>Confirm Password</label>
+            <input type="password" name="confirm_password"
+                   placeholder="Confirm your password" required>
+
+            <label>Sex</label>
+            <select name="sex" required>
+                <option value="">Select your sex</option>
+                <option value="Male">Male</option>
+                <option value="Female">Female</option>
+                <option value="Prefer not to say">Prefer not to say</option>
+            </select>
+
+            <label>Birthday</label>
+            <input type="date" name="birthday" required>
+
+            <button type="submit" class="btn login-btn">
+                CREATE ACCOUNT
+            </button>
+
+        </form>
+
+        <p class="back-link">
+            Already have an account?
+            <a href="index.html">Back to Login</a>
+        </p>
+
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Campus Gallery | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
